@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>天灾 360 · Disaster 360</title>
+<meta name="claude:search" content="3D自然灾害百科与模拟，中英文：地震、海啸、火山、龙卷风、台风、洪水、山火、雪崩、小行星等22种。Interactive 3D encyclopedia and simulator of natural disasters.">
+<style>/*CSS*/</style>
+</head>
+<body>
+<header id="top">
+  <a class="brand" href="#/home"><span class="logo" id="logo">🌋</span><span><b>天灾 360</b><small>Natural Disaster 3D</small></span></a>
+  <div id="langs" role="group" aria-label="语言 Language"><button type="button" data-lang="zh">中</button><button type="button" data-lang="bi">中+EN</button><button type="button" data-lang="en">EN</button></div>
+  <button id="btnTheme" class="hbtn" type="button" aria-label="深色 / 浅色 Dark or light">◐</button>
+</header>
+<main id="view"><p class="loading">正在载入… Loading…</p></main>
+<nav id="nav" aria-label="Main">
+  <a href="#/home" data-r="home"><i>🏠</i><span data-zh="首页" data-en="Home">首页</span></a>
+  <a href="#/all" data-r="all"><i>🌪️</i><span data-zh="灾害" data-en="Disasters">灾害</span></a>
+  <a href="#/map" data-r="map"><i>🌍</i><span data-zh="地图" data-en="Map">地图</span></a>
+  <a href="#/history" data-r="history"><i>📜</i><span data-zh="历史" data-en="History">历史</span></a>
+  <a href="#/safety" data-r="safety"><i>⛑️</i><span data-zh="自救" data-en="Safety">自救</span></a>
+</nav>
+<div id="sim" hidden role="dialog" aria-modal="true" aria-labelledby="sName">
+  <div class="dhead">
+    <button type="button" id="sClose" aria-label="返回 Back">‹</button>
+    <h2 id="sName"></h2>
+    <button type="button" id="sSound" aria-label="声音 Sound" aria-pressed="false">🔇</button>
+  </div>
+  <div class="dmain">
+    <div class="dstagewrap" id="sWrap"></div>
+    <div class="dinfo" id="sInfo"></div>
+  </div>
+</div>
+<script>/*DATA*/</script>
+<script>/*APP*/</script>
+</body>
+</html>
