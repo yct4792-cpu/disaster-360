@@ -4,7 +4,7 @@ const fam = {
   heat: () => import('./heat.js'), space: () => import('./space.js'), flood: () => import('./flood_scene.js'),
   n1: () => import('./new_ground.js'), n2: () => import('./new_sky.js'), n3: () => import('./new_water.js')
 };
-const flagship = {tsunami: () => import('./flag_tsunami.js')};
+const flagship = {tsunami: () => import('./flag_tsunami.js'), earthquake: () => import('./flag_quake.js')};
 const WHERE = {
   earthquake: 'geo', volcano: 'geo', landslide: 'geo', avalanche: 'geo', sinkhole: 'geo',
   tsunami: 'water', flood: 'water', surge: 'water', limnic: 'water',

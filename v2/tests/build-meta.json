@@ -1,6 +1,6 @@
 {
- "version": "d360v2:4dc38e477f0a",
- "entry": "main-NB2DFI2W.js",
+ "version": "d360v2:af84a307bf91",
+ "entry": "main-HR5ZUHKB.js",
  "files": [
   [
    "assets/c-chunk-5VENINEY.js",
@@ -31,8 +31,16 @@
    4423
   ],
   [
-   "assets/c-flag_tsunami-YY2G2NCN.js",
-   18039
+   "assets/c-chunk-XASBQCTT.js",
+   1778
+  ],
+  [
+   "assets/c-flag_quake-U2AGERXI.js",
+   11997
+  ],
+  [
+   "assets/c-flag_tsunami-ON2DAEGQ.js",
+   16352
   ],
   [
    "assets/c-flood_items-PW2P6MFJ.js",
@@ -83,8 +91,8 @@
    436575
   ],
   [
-   "assets/main-NB2DFI2W.js",
-   288228
+   "assets/main-HR5ZUHKB.js",
+   288280
   ],
   [
    "assets/styles-42R5HVM6.css",
