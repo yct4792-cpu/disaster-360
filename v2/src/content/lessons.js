@@ -48,3 +48,19 @@ export const MALAYSIA = [
   ['marineheat', ['珊瑚岛礁会受海水异常偏热影响。', 'Coral islands feel marine heatwaves.']],
   ['sinkhole', ['石灰岩地区和老旧管线要留意地陷。', 'Limestone areas and old pipes can lead to collapses.']]
 ];
+
+/* Version 1 wrote a few table headings in Chinese only; give each an English partner. */
+const HEADS = {
+  '崩塌 Fall': ['崩塌', 'Fall'], '滑坡 Slide': ['滑坡', 'Slide'], '泥石流 Debris flow': ['泥石流', 'Debris flow'], '蠕动 Creep': ['蠕动', 'Creep'],
+  '缓慢沉降型': ['缓慢沉降型', 'Slow sag'], '覆盖塌陷型': ['覆盖塌陷型', 'Cover collapse'],
+  '河流洪水': ['河流洪水', 'River flood'], '山洪': ['山洪', 'Flash flood'], '城市内涝': ['城市内涝', 'City flood'], '冰湖溃决': ['冰湖溃决', 'Glacier lake burst'],
+  '风速与范围': ['风速与范围', 'Wind and size'], '海底坡度': ['海底坡度', 'Seabed slope'], '潮汐': ['潮汐', 'Tide'],
+  '云内': ['云内', 'Inside a cloud'], '云地': ['云地', 'Cloud to ground'], '云间': ['云间', 'Cloud to cloud'],
+  '冻伤': ['冻伤', 'Frostbite'], '失温': ['失温', 'Hypothermia'],
+  '浮尘': ['浮尘', 'Floating dust'], '扬沙': ['扬沙', 'Blowing sand'], '沙尘暴': ['沙尘暴', 'Sandstorm'], '强沙尘暴': ['强沙尘暴', 'Severe sandstorm'],
+  '地下火': ['地下火', 'Ground fire'], '地表火': ['地表火', 'Surface fire'], '树冠火': ['树冠火', 'Crown fire'],
+  '气象干旱': ['气象干旱', 'Weather drought'], '农业干旱': ['农业干旱', 'Farm drought'], '水文干旱': ['水文干旱', 'Water drought'], '社会经济干旱': ['社会经济干旱', 'Social drought'],
+  '警戒 Level 1': ['警戒（1 级）', 'Alert (level 1)'], '热浪 Level 2': ['热浪（2 级）', 'Heatwave (level 2)'], '极端热浪 Level 3': ['极端热浪（3 级）', 'Extreme (level 3)'],
+  '日食量': ['日食量', 'Eats per day']
+};
+for (const l of LESSONS) l.scale = {...l.scale, rows: l.scale.rows.map(([head, text]) => [HEADS[head] || head, text])};

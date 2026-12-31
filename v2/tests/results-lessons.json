@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-31T08:44:47.392Z",
+ "pass": 11,
+ "fail": 0,
+ "results": [
+  {
+   "suite": "lessons",
+   "label": "landslide: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "sinkhole: all controls work (views 2, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "flood: all controls work (views 0, levels 4, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "surge: all controls work (views 0, levels 4, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "thunder: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "blizzard: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "sandstorm: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "wildfire: all controls work (views 0, levels 4, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "drought: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "heatwave: all controls work (views 2, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "locust: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

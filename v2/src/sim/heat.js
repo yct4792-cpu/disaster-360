@@ -167,11 +167,10 @@ export const drought = {
         if (dry > .6 && r() < dt * 6) dustP.emit({x: r.range(-90, 80), y: 1, z: r.range(-60, 70), vx: r.range(4, 10), vy: r.range(.5, 3), life: 4, s0: 3, s1: 14, a: .35, color: col('#c9a878'), drag: .1});
         w.sound = {wind: .1 + dry * .25};
       },
-      read: t => [['经过时间', 'Time passed', Math.round(smooth(5, 30, t) * months) + T_MONTH], ['水库蓄水（示意）', 'Reservoir (illustrative)', Math.max(0, Math.round(100 - dry * 105)) + '%']]
+      read: t => [['经过时间', 'Time passed', [Math.round(smooth(5, 30, t) * months) + ' 个月', Math.round(smooth(5, 30, t) * months) + ' months']], ['水库蓄水（示意）', 'Reservoir (illustrative)', Math.max(0, Math.round(100 - dry * 105)) + '%']]
     };
   }
 };
-const T_MONTH = [' 个月', ' months'];
 
 /* ================= heatwave ================= */
 export const heatwave = {
