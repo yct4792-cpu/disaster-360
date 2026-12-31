@@ -1,0 +1,235 @@
+{
+ "date": "2026-12-31T10:02:23.037Z",
+ "pass": 38,
+ "fail": 0,
+ "results": [
+  {
+   "suite": "flood",
+   "label": "3d: mission opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: cannot continue without a prediction",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: outcome names a street",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: gauge shows depth",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: rewind goes to first overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: comparison table has two runs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: hydrograph has two lines",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: wrong answer is explained",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: right answer offers retry",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: mission saved",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: reload keeps the place",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: retry restarts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: mission has no errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: mission opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: cannot continue without a prediction",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: outcome names a street",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: gauge shows depth",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: rewind goes to first overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: comparison table has two runs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: hydrograph has two lines",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: two maps side by side",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: wrong answer is explained",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: right answer offers retry",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: mission saved",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: reload keeps the place",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: retry restarts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: mission has no errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "fallback: seabed view changes the picture",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "fallback: progress moves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "fallback: one diagram after 20 changes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "fallback: at most one alert",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "fallback: one status region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "fallback: camera buttons hidden",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "fallback: scrub moves to 30 s",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "fallback: no errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "context loss: diagram with a retry button",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "context loss: place kept",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "context loss: retry restores 3D",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

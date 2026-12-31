@@ -1,0 +1,205 @@
+{
+ "date": "2026-12-31T09:25:01.255Z",
+ "environment": {
+  "browser": "Chromium 158.0.8127.0",
+  "gpu": "SwiftShader (software)",
+  "cpus": 4,
+  "memoryGB": 16,
+  "network": "localhost, no throttling"
+ },
+ "profiles": [
+  {
+   "profile": "phone",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "deviceScaleFactor": 2,
+   "load": {
+    "v2": {
+     "pageLoadMs": 183,
+     "firstSceneMs": 3205,
+     "filesFetched": 19,
+     "uncompressedKB": 1078
+    },
+    "v1": {
+     "pageLoadMs": 127,
+     "firstSceneMs": null,
+     "filesFetched": 1,
+     "uncompressedKB": 1828
+    }
+   },
+   "scenes": [
+    {
+     "id": "urbanflood",
+     "buildMs": 843,
+     "fps": 0,
+     "quality": "medium",
+     "pixelRatio": 1.5,
+     "drawCalls": 32,
+     "triangles": 654710,
+     "geometries": 32,
+     "textures": 6,
+     "jsHeapMB": 28
+    },
+    {
+     "id": "tsunami",
+     "buildMs": 11485,
+     "fps": 5,
+     "quality": "medium",
+     "pixelRatio": 1,
+     "drawCalls": 308,
+     "triangles": 612680,
+     "geometries": 90,
+     "textures": 34,
+     "jsHeapMB": 28
+    },
+    {
+     "id": "earthquake",
+     "buildMs": 1500,
+     "fps": 5,
+     "quality": "medium",
+     "pixelRatio": 0.75,
+     "drawCalls": 390,
+     "triangles": 162626,
+     "geometries": 146,
+     "textures": 40,
+     "jsHeapMB": 28
+    },
+    {
+     "id": "volcano",
+     "buildMs": 678,
+     "fps": 5,
+     "quality": "medium",
+     "pixelRatio": 0.7,
+     "drawCalls": 190,
+     "triangles": 843678,
+     "geometries": 47,
+     "textures": 44,
+     "jsHeapMB": 28
+    },
+    {
+     "id": "cyclone",
+     "buildMs": 1638,
+     "fps": 5,
+     "quality": "medium",
+     "pixelRatio": 0.7,
+     "drawCalls": 242,
+     "triangles": 408816,
+     "geometries": 84,
+     "textures": 44,
+     "jsHeapMB": 28
+    },
+    {
+     "id": "haze",
+     "buildMs": 1980,
+     "fps": 6,
+     "quality": "medium",
+     "pixelRatio": 0.7,
+     "drawCalls": 302,
+     "triangles": 527086,
+     "geometries": 63,
+     "textures": 51,
+     "jsHeapMB": 28
+    }
+   ]
+  },
+  {
+   "profile": "desktop",
+   "viewport": {
+    "width": 1440,
+    "height": 900
+   },
+   "deviceScaleFactor": 1,
+   "load": {
+    "v2": {
+     "pageLoadMs": 143,
+     "firstSceneMs": 3178,
+     "filesFetched": 19,
+     "uncompressedKB": 1078
+    },
+    "v1": {
+     "pageLoadMs": 104,
+     "firstSceneMs": null,
+     "filesFetched": 1,
+     "uncompressedKB": 1828
+    }
+   },
+   "scenes": [
+    {
+     "id": "urbanflood",
+     "buildMs": 5641,
+     "fps": 0,
+     "quality": "high",
+     "pixelRatio": 1,
+     "drawCalls": 32,
+     "triangles": 1062216,
+     "geometries": 32,
+     "textures": 6,
+     "jsHeapMB": 33
+    },
+    {
+     "id": "tsunami",
+     "buildMs": 16307,
+     "fps": 38,
+     "quality": "high",
+     "pixelRatio": 1,
+     "drawCalls": 317,
+     "triangles": 612710,
+     "geometries": 90,
+     "textures": 34,
+     "jsHeapMB": 33
+    },
+    {
+     "id": "earthquake",
+     "buildMs": 2119,
+     "fps": 4,
+     "quality": "high",
+     "pixelRatio": 0.75,
+     "drawCalls": 415,
+     "triangles": 162800,
+     "geometries": 146,
+     "textures": 40,
+     "jsHeapMB": 33
+    },
+    {
+     "id": "volcano",
+     "buildMs": 932,
+     "fps": 5,
+     "quality": "high",
+     "pixelRatio": 0.7,
+     "drawCalls": 189,
+     "triangles": 843650,
+     "geometries": 46,
+     "textures": 44,
+     "jsHeapMB": 33
+    },
+    {
+     "id": "cyclone",
+     "buildMs": 1467,
+     "fps": 5,
+     "quality": "high",
+     "pixelRatio": 0.7,
+     "drawCalls": 244,
+     "triangles": 408818,
+     "geometries": 84,
+     "textures": 44,
+     "jsHeapMB": 33
+    },
+    {
+     "id": "haze",
+     "buildMs": 1967,
+     "fps": 6,
+     "quality": "high",
+     "pixelRatio": 0.7,
+     "drawCalls": 302,
+     "triangles": 527068,
+     "geometries": 63,
+     "textures": 51,
+     "jsHeapMB": 33
+    }
+   ]
+  }
+ ],
+ "v1Errors": []
+}

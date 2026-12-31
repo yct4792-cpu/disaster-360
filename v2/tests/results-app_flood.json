@@ -1,0 +1,673 @@
+{
+ "date": "2026-12-31T12:21:08.205Z",
+ "pass": 111,
+ "fail": 0,
+ "results": [
+  {
+   "suite": "app",
+   "label": "route explore opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "route all opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "route atlas opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "route lab opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "route history opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "route safety opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "route malaysia opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "route progress opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "route teach opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "route sources opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "route worksheet/flood opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "route gobag opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "route map opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "route quiz opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "unknown route falls back to Explore",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "unknown lesson says so",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "odd lesson id does not break the page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "deep link opens a lesson directly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "search finds a lesson",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "search with no match says so",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "category filter narrows the list",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "all 34 cards show their picture",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "atlas lists all 90 records",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "atlas hazard filter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "Penang record keeps the national figure and warns not to add it",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "lesson evidence shows the same records",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "back returns to the atlas with the filter kept",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "atlas year filter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "history lists all 90 records",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "unchecked rows show no figure",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "every checked row links to its source",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "history hazard filter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "atlas and history have no errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "progress counts the lesson just done",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "a badge is earned for a full quiz",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "cancelling reset keeps progress",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "reset clears progress",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "import restores it",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "a wrong file is refused and nothing changes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "go-bag ticks survive a reload",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "switching language keeps the scene time",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "chosen language is remembered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "Escape closes settings",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "classroom mode applies",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "first Tab reaches the skip link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "skip link moves to the content",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "quiz answers with the keyboard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "every visible control has a name",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "welcome sets language and level",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "welcome shows once",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "works when storage is blocked",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "system reduced-motion setting is followed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "camera shake and flashes are off by default",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "they can be turned on",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "lost 3D context falls back to the diagram with a retry",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "retry brings 3D back",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "20 scene changes keep one canvas",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "20 scene changes do not leak GPU objects",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "no errors across scene changes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "layout phone360 360×800",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "layout phone390 390×844",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "layout tablet 768×1024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "layout landscape 844×390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "layout desktop 1440×900",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "version 1 worker installs for the test",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "first visit to V2 with V1 installed shows V2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "V2 gets its own service worker",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "each lesson says whether it is ready offline",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "V1 cache is left in place",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "V2 reloads offline",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "lessons not opened before work offline",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "atlas works offline",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "version 1 still opens offline",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: mission opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: cannot continue without a prediction",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: outcome names a street",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: gauge shows depth",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: rewind goes to first overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: comparison table has two runs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: hydrograph has two lines",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: wrong answer is explained",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: right answer offers retry",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: mission saved",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: reload keeps the place",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: retry restarts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "3d: mission has no errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: mission opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: cannot continue without a prediction",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: outcome names a street",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: gauge shows depth",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: rewind goes to first overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: comparison table has two runs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: hydrograph has two lines",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: two maps side by side",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: wrong answer is explained",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: right answer offers retry",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: mission saved",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: reload keeps the place",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: retry restarts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "2d: mission has no errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "fallback: seabed view changes the picture",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "fallback: progress moves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "fallback: one diagram after 20 changes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "fallback: at most one alert",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "fallback: one status region",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "fallback: camera buttons hidden",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "fallback: scrub moves to 30 s",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "fallback: no errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "context loss: diagram with a retry button",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "context loss: place kept",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "flood",
+   "label": "context loss: retry restores 3D",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-31T12:12:21.602Z",
+ "pass": 8,
+ "fail": 0,
+ "results": [
+  {
+   "suite": "upgrade",
+   "label": "old version 1 and its worker are installed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "upgrade",
+   "label": "the old address now opens the new app",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "upgrade",
+   "label": "the old cache is gone and the new one is there",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "upgrade",
+   "label": "an old link to a lesson opens the same lesson",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "upgrade",
+   "label": "the old home-screen icon still opens the app offline",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "upgrade",
+   "label": "the backup of version 1 opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "upgrade",
+   "label": "the new app links to the old version",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "upgrade",
+   "label": "a first visit to the main address lands in the new app",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

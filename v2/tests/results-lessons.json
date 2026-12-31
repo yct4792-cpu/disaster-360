@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-31T09:53:23.801Z",
+ "pass": 34,
+ "fail": 0,
+ "results": [
+  {
+   "suite": "lessons",
+   "label": "earthquake: all controls work (views 2, levels 4, options 3, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "volcano: all controls work (views 4, levels 4, options 3, diagrams 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "landslide: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "avalanche: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "sinkhole: all controls work (views 2, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "tsunami: all controls work (views 2, levels 4, options 2, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "flood: all controls work (views 0, levels 4, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "surge: all controls work (views 0, levels 4, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "limnic: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "tornado: all controls work (views 0, levels 6, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "cyclone: all controls work (views 3, levels 5, options 3, diagrams 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "thunder: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "hail: all controls work (views 0, levels 4, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "blizzard: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "icestorm: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "sandstorm: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "wildfire: all controls work (views 0, levels 4, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "drought: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "heatwave: all controls work (views 2, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "locust: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "asteroid: all controls work (views 0, levels 4, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "solar: all controls work (views 2, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "urbanflood: all controls work (views 0, levels 0, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "haze: all controls work (views 0, levels 3, options 2, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "rip: all controls work (views 0, levels 3, options 3, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "liquefaction: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "downburst: all controls work (views 0, levels 3, options 2, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "waterspout: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "glof: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "lahar: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "erosion: all controls work (views 0, levels 3, options 3, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "subsidence: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "rockfall: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "lessons",
+   "label": "marineheat: all controls work (views 0, levels 3, options 0, diagrams 2)",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}
