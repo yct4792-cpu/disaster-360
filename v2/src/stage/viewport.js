@@ -54,6 +54,7 @@ export class Viewport {
       if (token !== this.token || !this.host.isConnected) return;
       if (!stage) stage = new Stage({quality: store.get('quality', 'auto'), calm: reducedMotion()});
       stage.calm = reducedMotion();
+      stage.effects = !!store.get('effects', false);
       stage.onLost = () => { this.fail('lost'); };
       stage.attach(this.layerFor('3d'));
       stage.load(items, {view});

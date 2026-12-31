@@ -134,6 +134,15 @@ export default async function ({s, newPage, check, shot}) {
   check('system reduced-motion setting is followed', await p.evaluate(() => document.body.classList.contains('calm')));
   await p.context().close();
 
+  /* shake and flashes */
+  p = await newPage();
+  await p.goto(s.base + 'v2/#/d/thunder'); await p.waitForSelector('.lesson .vp-layer canvas'); await settle(p);
+  await p.click('[data-settings]');
+  check('camera shake and flashes are off by default', !(await p.isChecked('[data-pref="effects"]')));
+  await p.check('[data-pref="effects"]'); await p.click('[data-close]');
+  check('they can be turned on', await p.evaluate(() => localStorage.getItem('d360v2:effects')) === 'true');
+  await p.context().close();
+
   /* context loss, retry, and repeated scene changes */
   p = await newPage();
   await p.goto(s.base + 'v2/#/d/flood'); await p.waitForSelector('.lesson .vp-layer canvas'); await settle(p);
@@ -181,8 +190,8 @@ export default async function ({s, newPage, check, shot}) {
     await go(p, '#/d/volcano'); await p.waitForSelector('.lesson .vp-layer canvas'); await settle(p);
     const box = await p.locator('.lesson .vp-host').boundingBox();
     if (box.height < h * .3) problems.push(`scene only ${Math.round(box.height)}px tall`);
-    const small = await p.evaluate(() => [...document.querySelectorAll('.tabbar a, .controls button, .tabs2 button')].filter(e => e.getClientRects().length).map(e => e.getBoundingClientRect()).filter(r => r.height < 36 || r.width < 36).length);
-    if (small) problems.push(`${small} touch targets under 36px`);
+    const small = await p.evaluate(() => [...document.querySelectorAll('.tabbar a, .controls button, .tabs2 button')].filter(e => e.getClientRects().length).map(e => e.getBoundingClientRect()).filter(r => r.height < 43.5 || r.width < 43.5).length);
+    if (small) problems.push(`${small} touch targets under 44px`);
     check(`layout ${name} ${w}×${h}`, !problems.length, problems.join(' | '));
     await p.context().close();
   }
@@ -202,7 +211,10 @@ export default async function ({s, newPage, check, shot}) {
   await p.reload(); await p.waitForSelector('.home');
   check('V2 gets its own service worker', await p.evaluate(() => navigator.serviceWorker.controller?.scriptURL.endsWith('/v2/sw.js')));
   const caches2 = await p.evaluate(() => caches.keys());
+  await go(p, '#/d/hail'); await p.waitForTimeout(600);
+  check('each lesson says whether it is ready offline', /ready offline/.test(await p.textContent('.offline-state')));
   check('V1 cache is left in place', v1.caches.every(c => caches2.includes(c)) && v1.caches.length > 0, `${v1.caches} → ${caches2}`);
+  await go(p, '#/explore'); await p.waitForSelector('.home');
   await p.context().setOffline(true);
   await p.reload(); await p.waitForSelector('.home', {timeout: 30000});
   check('V2 reloads offline', await p.locator('.offline-note:visible').count() === 1);

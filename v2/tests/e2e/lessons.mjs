@@ -48,6 +48,13 @@ export default async function ({s, newPage, check}) {
       step = 'transport';
       const scrub = p.locator('.scrub'), max = +(await scrub.getAttribute('max'));
       await scrub.fill(String(max)); await p.waitForTimeout(150);
+      step = 'unfocused slider';
+      const want = +(max * .4).toFixed(1);
+      await p.evaluate(v => { document.activeElement?.blur(); const el = document.querySelector('.lesson .scrub'); el.value = v; el.dispatchEvent(new Event('input', {bubbles: true})); }, String(want));
+      await p.waitForTimeout(150);
+      if (Math.abs(+(await scrub.inputValue()) - want) > .3) bad.push(`slider without focus jumped back to ${await scrub.inputValue()}`);
+      await scrub.fill(String(max)); await p.waitForTimeout(150);
+      step = 'transport';
       await p.click('.replay'); await p.waitForTimeout(250);
       if (+(await scrub.inputValue()) > max / 2) bad.push('replay did not restart');
       await p.click('.play'); const t0 = await scrub.inputValue(); await p.waitForTimeout(500);

@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31T09:11:22.211Z",
- "pass": 70,
+ "date": "2026-12-31T10:12:31.604Z",
+ "pass": 73,
  "fail": 0,
  "results": [
   {
@@ -317,6 +317,18 @@
   },
   {
    "suite": "app",
+   "label": "camera shake and flashes are off by default",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "they can be turned on",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
    "label": "lost 3D context falls back to the diagram with a retry",
    "ok": true,
    "detail": ""
@@ -390,6 +402,12 @@
   {
    "suite": "app",
    "label": "V2 gets its own service worker",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "suite": "app",
+   "label": "each lesson says whether it is ready offline",
    "ok": true,
    "detail": ""
   },

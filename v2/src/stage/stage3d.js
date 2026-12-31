@@ -74,8 +74,8 @@ export class World {
   }
   sync(t) {
     const u = this.sky_, fog = this.scene.fog;
-    /* reduced motion: no lightning flashes */
-    if (this.stage.calm) this.flash = 0;
+    /* lightning flashes and camera shake are opt-in (settings), and never with reduced motion */
+    if (this.stage.calm || !this.stage.effects) this.flash = 0;
     u.time.value = t; u.flash.value = this.flash;
     for (const w of this.waters) { const q = w.userData.u; q.time.value = t; q.sky.value.copy(u.horizon.value).lerp(u.top.value, .35); q.sunDir.value.copy(u.sunDir.value); q.sunColor.value.copy(u.sunColor.value); q.fogColor.value.copy(fog.color); q.fogDensity.value = fog.density; }
     for (const s of this.systems) if (s instanceof Puffs) { const q = s.mesh.material.uniforms; q.fogColor.value.copy(fog.color); q.fogDensity.value = fog.density; if (!s.additive) q.light.value.setScalar(clamp(.35 + this.baseHemi * .35 + this.baseSun * .12, .3, 1.15) + this.flash * .8); }
@@ -200,7 +200,7 @@ export class Stage3D {
     const floor = (p.inst?.floor ? p.inst.floor(cam.position.x, cam.position.z) : 0) + 2.5;
     if (cam.position.y < floor) cam.position.y = floor;
     cam.lookAt(t);
-    const s = this.calm ? 0 : p.world.shake;
+    const s = this.calm || !this.effects ? 0 : p.world.shake;
     if (s > .001) {
       const k = this.shakeT * 17;
       cam.position.x += (noise(k, 1) - .5) * s * 2; cam.position.y += (noise(k, 7) - .5) * s * 1.6;

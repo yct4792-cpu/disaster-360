@@ -9,9 +9,9 @@ import {serve, browser, page, V2} from '../tests/e2e/lib.mjs';
 const FPS = 12, W = 450, H = 800, SCALE = 1.6;   // 720 × 1280
 /* [lesson, from, to, seconds, 中文, English] — from/to are fractions of the lesson's own timeline */
 const CUTS = [
-  ['urbanflood', .08, .75, 5, '雨一直下，水会流去哪里？', 'It keeps raining. Where does the water go?'],
-  ['tsunami', .25, .85, 5, '海啸是一整层海水在移动', 'A tsunami moves the whole depth of the sea'],
-  ['volcano', .15, .8, 5, '火山里面发生了什么？', 'What happens inside a volcano?']
+  ['flood', .25, .9, 5, '河水漫过堤岸时，会发生什么？', 'What happens when a river tops its banks?'],
+  ['tsunami', .36, .72, 5, '海啸是一整层海水在移动', 'A tsunami moves the whole depth of the sea'],
+  ['volcano', .04, .6, 5, '火山喷发后，火山灰飘去哪里？', 'Where does the ash go after an eruption?']
 ];
 const frames = join(tmpdir(), 'd360-replay'); rmSync(frames, {recursive: true, force: true}); mkdirSync(frames, {recursive: true});
 const s = await serve(), b = await browser();
