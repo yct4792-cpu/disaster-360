@@ -190,14 +190,15 @@ export default async function ({s, newPage, check, shot}) {
   /* offline, and a phone that already has version 1 installed */
   p = await newPage();
   await p.goto(s.base + 'index.html');
-  await p.evaluate(() => navigator.serviceWorker?.ready.then(() => 1));
+  const ready = () => p.evaluate(() => Promise.race([navigator.serviceWorker.ready.then(() => true), new Promise(r => setTimeout(() => r(false), 45000))]));
+  await p.evaluate(() => navigator.serviceWorker.register('sw.js'));
+  check('version 1 worker installs for the test', await ready());
   await p.waitForTimeout(1500);
   const v1 = {title: await p.title(), caches: await p.evaluate(() => caches.keys())};
   p.errors.length = 0;
   await p.goto(s.base + 'v2/#/explore'); await p.waitForSelector('.home');
   check('first visit to V2 with V1 installed shows V2', /Disaster 360/.test(await p.title()) && await p.locator('.tabbar').count() === 1);
-  await p.evaluate(async () => { await navigator.serviceWorker.register('./sw.js'); await navigator.serviceWorker.ready; });
-  await p.waitForFunction(() => navigator.serviceWorker.controller?.scriptURL.endsWith('/v2/sw.js'), null, {timeout: 60000}).catch(() => {});
+    await p.waitForFunction(() => navigator.serviceWorker.controller?.scriptURL.endsWith('/v2/sw.js'), null, {timeout: 60000}).catch(() => {});
   await p.reload(); await p.waitForSelector('.home');
   check('V2 gets its own service worker', await p.evaluate(() => navigator.serviceWorker.controller?.scriptURL.endsWith('/v2/sw.js')));
   const caches2 = await p.evaluate(() => caches.keys());

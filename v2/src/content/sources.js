@@ -1,5 +1,5 @@
-/* Reference database. "checked" = the page was opened or returned by a search on that date while building V2.
-   Lesson text is a teaching summary written for children; it is not a quotation of these pages. */
+/* Lesson reference links, collected on the date below. Lesson text is a teaching summary written for children;
+   it is not a quotation and has not been checked sentence by sentence against these pages. */
 export const REVIEWED = '2026-12-31';
 const s = (publisher, title, url) => ({publisher, title, url, checked: REVIEWED});
 export const SOURCES = {
