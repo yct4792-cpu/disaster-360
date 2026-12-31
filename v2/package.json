@@ -1,0 +1,16 @@
+{
+  "name": "disaster-360-v2",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test tests/unit/",
+    "e2e": "node tests/e2e/run.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.0",
+    "three": "0.169.0",
+    "playwright-core": "1.49.1"
+  }
+}
