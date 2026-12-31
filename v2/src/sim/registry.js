@@ -4,6 +4,7 @@ const fam = {
   heat: () => import('./heat.js'), space: () => import('./space.js'), flood: () => import('./flood_scene.js'),
   n1: () => import('./new_ground.js'), n2: () => import('./new_sky.js'), n3: () => import('./new_water.js')
 };
+const flagship = {tsunami: () => import('./flag_tsunami.js')};
 const WHERE = {
   earthquake: 'geo', volcano: 'geo', landslide: 'geo', avalanche: 'geo', sinkhole: 'geo',
   tsunami: 'water', flood: 'water', surge: 'water', limnic: 'water',
@@ -16,8 +17,9 @@ const WHERE = {
 };
 export async function sceneFor(id) {
   if (id === 'urbanflood') { const [f, m] = await Promise.all([fam.flood(), import('../app/flood_items.js')]); return m.lessonItem(f); }
-  const f = WHERE[id]; if (!f) return null;
-  const mod = await fam[f]();
+  const f = WHERE[id];
+  if (!flagship[id] && !f) return null;
+  const mod = await (flagship[id] || fam[f])();
   const scn = Object.values(mod).find(s => s && s.id === id && s.build);
   return scn ? {scn} : null;
 }

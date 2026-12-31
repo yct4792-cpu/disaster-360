@@ -116,11 +116,11 @@ export class Viewport {
   get dur() { return this.scn?.dur || 30; }
   draw() {
     if (this.kind !== '2d' || !this.svgBox) return;
-    const own = this.items?.[0]?.draw2d;
+    const own = this.items?.[0]?.draw2d || this.scn?.draw2d;
     const id = this.state.id, p = this.state.time / this.dur, lv = this.items?.[0]?.level ?? 0;
     this.svgBox.innerHTML = own ? own(this.state.dview, this.state.time, this.items) : drawDiagram(id, this.state.dview, p, lv);
   }
-  diagramViews() { return this.items?.[0]?.views2d || (DIAGRAMS[this.state.id] || DIAGRAMS.generic).views; }
+  diagramViews() { return this.items?.[0]?.views2d || this.scn?.views2d || (DIAGRAMS[this.state.id] || DIAGRAMS.generic).views; }
   placeLabels() {
     if (this.kind !== '3d' || !stage?.world) return;
     if (stage.panes.length > 1) {
