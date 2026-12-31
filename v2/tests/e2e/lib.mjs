@@ -9,14 +9,14 @@ export const V2 = join(dirname(fileURLToPath(import.meta.url)), '../..');
 export const REPO = join(V2, '..');
 const TYPES = {'.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml'};
 
-export function serve(port = 0) {
+export function serve(port = 0, root = () => REPO) {
   const server = createServer(async (req, res) => {
     let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
     if (!p.startsWith('/disaster-360/')) { res.writeHead(404); return res.end(); }
     p = normalize(p.slice('/disaster-360/'.length) || 'index.html');
     if (p.startsWith('..')) { res.writeHead(403); return res.end(); }
     if (p === '.' || p.endsWith('/')) p = join(p, 'index.html');
-    try { const body = await readFile(join(REPO, p)); res.writeHead(200, {'content-type': TYPES[extname(p)] || 'application/octet-stream', 'cache-control': 'no-cache'}); res.end(body); }
+    try { const body = await readFile(join(root(), p)); res.writeHead(200, {'content-type': TYPES[extname(p)] || 'application/octet-stream', 'cache-control': 'no-cache'}); res.end(body); }
     catch (e) { res.writeHead(404); res.end('not found'); }
   });
   return new Promise(r => server.listen(port, '127.0.0.1', () => r({server, base: `http://127.0.0.1:${server.address().port}/disaster-360/`, close: () => new Promise(c => { server.closeAllConnections(); server.close(c); })})));

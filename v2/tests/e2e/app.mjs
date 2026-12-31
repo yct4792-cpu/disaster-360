@@ -196,9 +196,9 @@ export default async function ({s, newPage, check, shot}) {
     await p.context().close();
   }
 
-  /* offline, and a phone that already has version 1 installed */
+  /* offline, with the backup copy of version 1 installed too (the upgrade from the old address is in upgrade.mjs) */
   p = await newPage();
-  await p.goto(s.base + 'index.html');
+  await p.goto(s.base + 'v1/index.html');
   const ready = () => p.evaluate(() => Promise.race([navigator.serviceWorker.ready.then(() => true), new Promise(r => setTimeout(() => r(false), 45000))]));
   await p.evaluate(() => navigator.serviceWorker.register('sw.js'));
   check('version 1 worker installs for the test', await ready());
@@ -224,7 +224,7 @@ export default async function ({s, newPage, check, shot}) {
   await go(p, '#/atlas'); await p.waitForSelector('.atlas .vp-layer canvas', {timeout: 90000}).catch(() => {});
   check('atlas works offline', await p.locator('.atlas .vp-layer canvas').count() === 1);
   p.errors.length = 0;
-  await p.goto(s.base + 'index.html');
+  await p.goto(s.base + 'v1/index.html');
   check('version 1 still opens offline', await p.title() === v1.title, await p.title());
   await p.context().setOffline(false);
   await p.context().close();

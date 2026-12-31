@@ -1,13 +1,21 @@
-// 离线缓存：本站文件先用缓存打开，同时在后台取新版本更新缓存
-const C = 'disaster-360-89e70567';
-const CORE = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
-self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(CORE.map(u => new Request(u, {cache: 'reload'})))).then(() => self.skipWaiting())); });
-self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('disaster-360-') && k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
+// The app now lives in v2/. This worker replaces version 1's worker at the old address:
+// it drops version 1's old cache, moves open windows on, and keeps the old home-screen icon working offline.
+const C = 'd360root:2';
+const HOME = ['./', 'index.html'];
+const scopePath = new URL(self.registration.scope).pathname;
+const isHome = url => { const p = new URL(url).pathname; return p === scopePath || p === scopePath + 'index.html'; };
+self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(HOME.map(u => new Request(u, {cache: 'reload'})))).then(() => self.skipWaiting())); });
+self.addEventListener('activate', e => {
+  e.waitUntil((async () => {
+    const old = (await caches.keys()).filter(k => k === 'disaster-360-89e70567' || (k.startsWith('d360root:') && k !== C));
+    await Promise.all(old.map(k => caches.delete(k)));
+    await self.clients.claim();
+    if (!old.length) return;
+    for (const w of await self.clients.matchAll({type: 'window'})) if (isHome(w.url)) w.navigate(w.url).catch(() => {});
+  })());
+});
 self.addEventListener('fetch', e => {
-  const u = new URL(e.request.url);
-  if (e.request.method !== 'GET' || u.origin !== location.origin) return;
-  e.respondWith(caches.open(C).then(c => c.match(e.request, {ignoreSearch: true}).then(hit => {
-    const net = fetch(e.request).then(r => { if (r && r.ok) c.put(e.request, r.clone()); return r; }).catch(() => hit);
-    return hit || net;
-  })));
+  if (e.request.mode !== 'navigate' || !isHome(e.request.url)) return;
+  e.respondWith(fetch(e.request).then(r => r.ok ? r : Promise.reject(new Error('bad response')))
+    .catch(() => caches.open(C).then(c => c.match('index.html'))));
 });

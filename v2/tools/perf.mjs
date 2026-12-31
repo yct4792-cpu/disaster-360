@@ -13,7 +13,7 @@ const save = (p, name) => p.screenshot({path: join(shots, name + '.jpg'), type: 
 
 for (const [profile, viewport, dpr] of [['phone', {width: 390, height: 844}, 2], ['desktop', {width: 1440, height: 900}, 1]]) {
   const res = {profile, viewport, deviceScaleFactor: dpr, load: {}, scenes: []};
-  for (const [name, path, ready] of [['v2', 'v2/#/explore', '.vp-layer canvas'], ['v1', 'index.html', 'body']]) {
+  for (const [name, path, ready] of [['v2', 'v2/#/explore', '.vp-layer canvas'], ['v1', 'v1/index.html', 'body']]) {
     const p = await page(b, {viewport, deviceScaleFactor: dpr});
     await p.addInitScript(() => { localStorage.setItem('d360v2:onboarded', 'true'); });
     let bytes = 0, files = 0; const pending = [];
@@ -49,7 +49,7 @@ for (const [profile, viewport, dpr] of [['phone', {width: 390, height: 844}, 2],
 }
 /* the same topics in version 1, for a side-by-side look */
 const p = await page(b, {viewport: {width: 390, height: 844}});
-await p.goto(s.base + 'index.html');
+await p.goto(s.base + 'v1/index.html');
 for (const id of ['tsunami', 'volcano', 'earthquake']) {
   await p.evaluate(h => { location.hash = h; }, '#/d/' + id);
   await p.waitForTimeout(9000);

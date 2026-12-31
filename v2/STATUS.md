@@ -1,7 +1,12 @@
 # Disaster 360 V2 — status (31 Dec 2026)
 
-Branch `disaster-v2-studio`. Everything new is under `v2/`. Version 1, `main` and GitHub Pages are untouched.
-Baseline check: root `index.html` blob is still `b825893307e618e5ae0b2cfd9cdb271a6fae9d72`, and `git diff main -- . ':!v2'` shows only `DISASTER_V2_BRIEF.md`.
+V2 is the current version. At the owner's request (31 Dec 2026) the main address now opens it, and version 1 is kept as a backup:
+
+- `v1/` — a copy you can open; its `index.html` is byte-for-byte the old one (blob `b825893307e618e5ae0b2cfd9cdb271a6fae9d72`).
+- branch `v1-backup` — the whole repository as `main` was before the switch (`2af8911`).
+- root `index.html` — a redirect to `v2/` that keeps lesson links; root `sw.js` — moves installed phones over.
+
+This replaces the brief's earlier instruction not to touch the root files.
 
 ## Done
 
@@ -45,6 +50,7 @@ Final build, 31 Dec 2026, headless Chromium 158 with a software GPU (SwiftShader
 | Unit tests (flood, tsunami, quake, volcano, cyclone models) | 27 / 27 |
 | `lessons`: every lesson's views, levels, options, slider, transport, diagrams, tabs, quiz, languages, worksheet | 34 / 34 lessons |
 | `flood`: mission in 3D and 2D, fallback, context loss | 38 / 38 |
+| `upgrade`: installed version 1 moves to V2 (online and offline), old lesson links, the backup copy, first visit | 8 / 8 |
 | `app`: routes, atlas, history, progress, keyboard, storage failure, reduced motion, leaks, five screen sizes, offline, version 1 installed first | 73 / 73 |
 
 20 lesson changes: one canvas, 63 geometries and 45 textures before and after, JS heap flat at about 33 MB.
@@ -82,9 +88,10 @@ node tools/references.mjs       # REFERENCES.md
 ```
 After `thumbs.mjs`, run `build` again so the offline list includes the pictures.
 
-## Publishing (your choice; nothing was published)
+## Publishing and going back
 
-GitHub Pages serves `main`. To put V2 live at `/disaster-360/v2/`, merge `disaster-v2-studio` into `main` (a pull request on GitHub does this). The diff is only `v2/` and the brief, so version 1 stays as it is.
+GitHub Pages serves `main`. To go back to version 1 at the main address, restore the root `index.html` and `sw.js` from branch `v1-backup`
+(a phone that already moved over would need the new `sw.js` to hand back, so test that first), or revert the merge commit.
 
 ## To continue
 

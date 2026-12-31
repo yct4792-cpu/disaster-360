@@ -1,6 +1,6 @@
 {
- "version": "d360v2:7fed43358e76",
- "entry": "main-D7UGQAKF.js",
+ "version": "d360v2:b91bd074eb50",
+ "entry": "main-TSQA3OOQ.js",
  "files": [
   [
    "assets/c-chunk-4F3VGKMW.js",
@@ -107,8 +107,8 @@
    436575
   ],
   [
-   "assets/main-D7UGQAKF.js",
-   307631
+   "assets/main-TSQA3OOQ.js",
+   307639
   ],
   [
    "assets/styles-JRKIQEUR.css",
