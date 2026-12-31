@@ -1,0 +1,41 @@
+/* Reference database. "checked" = the page was opened or returned by a search on that date while building V2.
+   Lesson text is a teaching summary written for children; it is not a quotation of these pages. */
+export const REVIEWED = '2026-12-31';
+const s = (publisher, title, url) => ({publisher, title, url, checked: REVIEWED});
+export const SOURCES = {
+  'usgs-eq': s('USGS', 'Earthquake Hazards Program', 'https://earthquake.usgs.gov/'),
+  'usgs-volc': s('USGS', 'Volcano Hazards Program', 'https://volcanoes.usgs.gov/'),
+  'usgs-pdc': s('USGS', 'Pyroclastic flows move fast and destroy everything in their path', 'https://www.usgs.gov/programs/vhp/pyroclastic-flows-move-fast-and-destroy-everything-their-path'),
+  'usgs-lahar': s('USGS', 'Volcano Hazards Program (lahars)', 'https://volcanoes.usgs.gov/'),
+  'usgs-land': s('USGS', 'Landslides glossary', 'https://www.usgs.gov/glossary/landslides-glossary'),
+  'usgs-sink': s('USGS', 'Sinkholes (Water Science School)', 'https://www.usgs.gov/water-science-school/science/sinkholes'),
+  'usgs-subs': s('USGS', 'Land subsidence', 'https://www.usgs.gov/mission-areas/water-resources/science/land-subsidence'),
+  'nadma': s('NADMA Malaysia', 'National Disaster Management Agency', 'https://www.nadma.gov.my/'),
+  'publicinfobanjir': s('DID Malaysia', 'Public InfoBanjir', 'https://publicinfobanjir.water.gov.my/'),
+  'metmalaysia': s('MetMalaysia', 'Thunderstorm warnings', 'https://www.met.gov.my/en/ramalan/ribut-petir/'),
+  'noaa-tsunami': s('NOAA', 'Science behind tsunamis', 'https://noaa.gov/explainers/science-behind-tsunamis'),
+  'nws-tsunami': s('US National Weather Service', 'About tsunamis', 'https://weather.gov/safety/tsunami-about'),
+  'ready-tsunami': s('Ready.gov', 'Tsunamis (for kids)', 'https://www.ready.gov/kids/disaster-facts/tsunamis'),
+  'noaa-surge': s('NOAA', 'Storm surge overview', 'https://www.noaa.gov/storm-surge-overview'),
+  'nhc': s('US National Hurricane Center', 'Hurricane hazards', 'https://www.nhc.noaa.gov/prepare/hazards.php'),
+  'noaa-rip': s('US National Hurricane Center', 'Rip currents', 'https://www.nhc.noaa.gov/rip-currents/index.html'),
+  'nws-ef': s('US National Weather Service', 'The Enhanced Fujita scale', 'https://www.weather.gov/oun/efscale'),
+  'nws-tornado': s('US National Weather Service', 'Tornado safety', 'https://www.weather.gov/ctp/tornadosafety'),
+  'noaa-tornado': s('NOAA JetStream', 'Tornadoes', 'https://noaa.gov/jetstream/thunderstorms/thunderstorm-hazards-tornadoes'),
+  'nws-lightning': s('US National Weather Service', 'Lightning safety', 'https://www.weather.gov/safety/lightning-safety'),
+  'noaa-hail': s('NOAA NSSL', 'Severe Weather 101', 'https://www.nssl.noaa.gov/education/svrwx101/'),
+  'noaa-downburst': s('NOAA NSSL', 'Severe Weather 101', 'https://www.nssl.noaa.gov/education/svrwx101/'),
+  'nws-winter': s('NOAA NSSL', 'Winter weather FAQ', 'https://www.nssl.noaa.gov/education/svrwx101/winter/faq/'),
+  'wmo-dust': s('WMO', 'Sand and dust storms', 'https://wmo.int/themes/sand-and-dust-storms'),
+  'asmc': s('ASEAN Specialised Meteorological Centre', 'Regional haze situation', 'https://asmc.asean.org/home/'),
+  'who-heat': s('WHO', 'Heat and health', 'https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health'),
+  'fao-locust': s('FAO', 'Locust Watch', 'https://www.fao.org/locust-watch/en'),
+  'undrr-hips': s('UNDRR', 'Hazard Information Profiles', 'https://www.undrr.org/understanding-disaster-risk/terminology/hips'),
+  'noaa-swpc': s('NOAA', 'Space Weather Prediction Center', 'https://www.swpc.noaa.gov/'),
+  'usgs-liq': s('USGS', 'What is liquefaction?', 'https://www.usgs.gov/faqs/what-liquefaction'),
+  'icimod-glof': s('ICIMOD', 'Floods, GLOFs and early warning systems', 'https://www.icimod.org/floods-glofs-and-early-warning-systems/'),
+  'nasa-pd': s('NASA', 'Planetary defense overview', 'https://science.nasa.gov/planetary-defense-overview/'),
+  'noaa-spout': s('NOAA National Ocean Service', 'Weird ocean weather', 'https://oceanservice.noaa.gov/ocean/weird-ocean-weather.html'),
+  'noaa-mhw': s('NOAA Research', 'Exploring marine heatwaves', 'https://research.noaa.gov/2024/05/22/in-hot-water-exploring-marine-heatwaves/'),
+  'did-coast': s('Selangor Water (state government)', 'Coastal management', 'https://water.selangor.gov.my/en/info/functions/coastal-management')
+};

@@ -179,7 +179,7 @@ export const volcano = {
   stages: [[0, '休眠中的火山。岩浆在地下几公里处慢慢聚集。', 'A sleeping volcano. Magma is slowly collecting a few kilometres down.'],
     [5, '前兆：小地震、冒气、山体微微鼓起。', 'Warning signs: small quakes, steam and a slight bulge.'],
     [10, '喷发！气体膨胀，把岩浆炸成火山灰和火山弹。', 'Eruption! Expanding gas blasts magma into ash and lava bombs.'],
-    [19, '熔岩沿山谷流下；大喷发会出现火山碎屑流，速度超过每小时 100 公里。', 'Lava runs down the gullies; big eruptions send pyroclastic flows faster than 100 km/h.'],
+    [19, '熔岩沿山谷流下；大喷发会出现火山碎屑流，速度常超过每小时 80 公里。', 'Lava runs down the gullies; big eruptions send pyroclastic flows faster than 80 km/h.'],
     [30, '火山灰蔽日，落灰压垮屋顶、污染水源。', 'Ash blocks the sun; falling ash crushes roofs and fouls water.']],
   build(w, L, o) { return o.mode === 'cut' ? volcanoCut(w, L) : volcanoReal(w, L); }
 };
